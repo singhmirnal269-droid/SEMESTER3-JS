@@ -1,0 +1,20 @@
+{
+  "name": "semester3",
+  "version": "1.0.0",
+  "description": "node -v",
+  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "nom -v"
+  },
+  "license": "ISC",
+  "author": "npm -v",
+  "type": "node server.js",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
